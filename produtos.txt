@@ -1,0 +1,3 @@
+francielly;Celular;20000;2345
+Danilo;maquina de lavar;20000;1500
+Camilla;Caixa de Batom;5000;500
